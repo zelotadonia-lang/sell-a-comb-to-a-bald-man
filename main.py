@@ -15,7 +15,7 @@ TEXT = (
 
 
 def main():
-    # The kit gate admits one line of 1-199 characters; fail loudly
+    # The kit gate admits a single line of 1-199 characters; fail loudly
     # instead of shipping a blank, multi-line, or over-long entry.
     assert "\n" not in TEXT, "entry must be a single line"
     assert 1 <= len(TEXT) <= 199, "entry must be 1-199 characters"
